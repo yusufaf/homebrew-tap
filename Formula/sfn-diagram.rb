@@ -3,28 +3,28 @@
 class SfnDiagram < Formula
   desc "Generate SVG, Mermaid, and HTML diagrams from AWS Step Functions definitions"
   homepage "https://sfn.yusufaf.dev"
-  version "2.3.0"
+  version "2.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.0/sfn-diagram-darwin-arm64"
-      sha256 "3b51fce4ff76a3584b5ba90411d8491a13f68852c6a8e034c25d220b3e807372"
+      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.1/sfn-diagram-darwin-arm64"
+      sha256 "5ac8403cab5b3a2b405292376c167c9a0fc1fb3094cf9bfe9b19fba945ecad3d"
     end
     on_intel do
-      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.0/sfn-diagram-darwin-x64"
-      sha256 "e13f988ed92483b6270e327639cd0e7120fae2b6d32c9f8456355aadee75668b"
+      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.1/sfn-diagram-darwin-x64"
+      sha256 "f768cbba1d0a69986e6611e8c1994b7224eeb2879eb5bce9a6039e790e6dad3b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.0/sfn-diagram-linux-arm64"
-      sha256 "350d9eb318d80ef7f835b4a3ec9cfc549668c31393da1f4227e8ebf26cb5ef95"
+      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.1/sfn-diagram-linux-arm64"
+      sha256 "5fc160668860cc2af001f53f4874ff3c64af24983d20ec6bfbf71889e76e8b34"
     end
     on_intel do
-      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.0/sfn-diagram-linux-x64"
-      sha256 "4677f8412fd3f1a71dd591194e87765904576c7f483effefd00eac338ad112d2"
+      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.1/sfn-diagram-linux-x64"
+      sha256 "684472f7ec02e00150b3d309bda82e1b15970b9b2748e824833f79b516b371ac"
     end
   end
 

@@ -2,29 +2,29 @@
 # Do not edit by hand; the release workflow overwrites this file on every release.
 class SfnDiagram < Formula
   desc "Generate SVG, Mermaid, and HTML diagrams from AWS Step Functions definitions"
-  homepage "https://sfn.yusufaf.dev"
-  version "2.3.1"
+  homepage "https://sfn-diagram.dev"
+  version "2.3.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.1/sfn-diagram-darwin-arm64"
-      sha256 "5ac8403cab5b3a2b405292376c167c9a0fc1fb3094cf9bfe9b19fba945ecad3d"
+      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.2/sfn-diagram-darwin-arm64"
+      sha256 "8a5b3c873a1b8776e361257c0de864a9cf041b1134f9ebda5792790598e2e924"
     end
     on_intel do
-      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.1/sfn-diagram-darwin-x64"
-      sha256 "f768cbba1d0a69986e6611e8c1994b7224eeb2879eb5bce9a6039e790e6dad3b"
+      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.2/sfn-diagram-darwin-x64"
+      sha256 "a2c3fec259dc68d0cd20b1d8dc281f7644a0e49d2f092c90b69926f6d0b6ecab"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.1/sfn-diagram-linux-arm64"
-      sha256 "5fc160668860cc2af001f53f4874ff3c64af24983d20ec6bfbf71889e76e8b34"
+      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.2/sfn-diagram-linux-arm64"
+      sha256 "160e5020c5a7ae893027db80e65cfe3349954acef65cad18c51e6cf900621c6a"
     end
     on_intel do
-      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.1/sfn-diagram-linux-x64"
-      sha256 "684472f7ec02e00150b3d309bda82e1b15970b9b2748e824833f79b516b371ac"
+      url "https://github.com/yusufaf/sfn-diagram/releases/download/sfn-diagram-v2.3.2/sfn-diagram-linux-x64"
+      sha256 "b319f3c6b113f6dba1d588f4bc9c8d422076909d00b6b77c6f2e93a71c3e5f2f"
     end
   end
 
